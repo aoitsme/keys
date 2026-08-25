@@ -1,3 +1,5 @@
+// Auto-generated. Do not edit.
+
 android_app_certificate {
     name: "com.android.adbd.certificate.override",
     certificate: "com.android.adbd.certificate.override",
@@ -14,6 +16,11 @@ android_app_certificate {
 }
 
 android_app_certificate {
+    name: "com.android.appsearch.apk.certificate.override",
+    certificate: "com.android.appsearch.apk.certificate.override",
+}
+
+android_app_certificate {
     name: "com.android.appsearch.certificate.override",
     certificate: "com.android.appsearch.certificate.override",
 }
@@ -26,6 +33,11 @@ android_app_certificate {
 android_app_certificate {
     name: "com.android.bluetooth.certificate.override",
     certificate: "com.android.bluetooth.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.bt.certificate.override",
+    certificate: "com.android.bt.certificate.override",
 }
 
 android_app_certificate {
@@ -59,6 +71,11 @@ android_app_certificate {
 }
 
 android_app_certificate {
+    name: "com.android.crashrecovery.certificate.override",
+    certificate: "com.android.crashrecovery.certificate.override",
+}
+
+android_app_certificate {
     name: "com.android.devicelock.certificate.override",
     certificate: "com.android.devicelock.certificate.override",
 }
@@ -69,8 +86,18 @@ android_app_certificate {
 }
 
 android_app_certificate {
+    name: "com.android.federatedcompute.certificate.override",
+    certificate: "com.android.federatedcompute.certificate.override",
+}
+
+android_app_certificate {
     name: "com.android.graphics.pdf.certificate.override",
     certificate: "com.android.graphics.pdf.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.hardware.authsecret.certificate.override",
+    certificate: "com.android.hardware.authsecret.certificate.override",
 }
 
 android_app_certificate {
@@ -94,8 +121,68 @@ android_app_certificate {
 }
 
 android_app_certificate {
+    name: "com.android.hardware.contexthub.certificate.override",
+    certificate: "com.android.hardware.contexthub.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.hardware.dumpstate.certificate.override",
+    certificate: "com.android.hardware.dumpstate.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.hardware.gatekeeper.nonsecure.certificate.override",
+    certificate: "com.android.hardware.gatekeeper.nonsecure.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.hardware.neuralnetworks.certificate.override",
+    certificate: "com.android.hardware.neuralnetworks.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.hardware.power.certificate.override",
+    certificate: "com.android.hardware.power.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.hardware.rebootescrow.certificate.override",
+    certificate: "com.android.hardware.rebootescrow.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.hardware.thermal.certificate.override",
+    certificate: "com.android.hardware.thermal.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.hardware.threadnetwork.certificate.override",
+    certificate: "com.android.hardware.threadnetwork.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.hardware.uwb.certificate.override",
+    certificate: "com.android.hardware.uwb.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.hardware.vibrator.certificate.override",
+    certificate: "com.android.hardware.vibrator.certificate.override",
+}
+
+android_app_certificate {
     name: "com.android.hardware.wifi.certificate.override",
     certificate: "com.android.hardware.wifi.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.health.connect.backuprestore.certificate.override",
+    certificate: "com.android.health.connect.backuprestore.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.healthconnect.controller.certificate.override",
+    certificate: "com.android.healthconnect.controller.certificate.override",
 }
 
 android_app_certificate {
@@ -149,6 +236,11 @@ android_app_certificate {
 }
 
 android_app_certificate {
+    name: "com.android.nfcservices.certificate.override",
+    certificate: "com.android.nfcservices.certificate.override",
+}
+
+android_app_certificate {
     name: "com.android.ondevicepersonalization.certificate.override",
     certificate: "com.android.ondevicepersonalization.certificate.override",
 }
@@ -161,6 +253,11 @@ android_app_certificate {
 android_app_certificate {
     name: "com.android.permission.certificate.override",
     certificate: "com.android.permission.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.profiling.certificate.override",
+    certificate: "com.android.profiling.certificate.override",
 }
 
 android_app_certificate {
@@ -204,6 +301,11 @@ android_app_certificate {
 }
 
 android_app_certificate {
+    name: "com.android.telephonycore.certificate.override",
+    certificate: "com.android.telephonycore.certificate.override",
+}
+
+android_app_certificate {
     name: "com.android.telephonymodules.certificate.override",
     certificate: "com.android.telephonymodules.certificate.override",
 }
@@ -216,6 +318,11 @@ android_app_certificate {
 android_app_certificate {
     name: "com.android.tzdata.certificate.override",
     certificate: "com.android.tzdata.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.uprobestats.certificate.override",
+    certificate: "com.android.uprobestats.certificate.override",
 }
 
 android_app_certificate {
@@ -236,6 +343,11 @@ android_app_certificate {
 android_app_certificate {
     name: "com.android.vndk.current.certificate.override",
     certificate: "com.android.vndk.current.certificate.override",
+}
+
+android_app_certificate {
+    name: "com.android.vndk.current.on_vendor.certificate.override",
+    certificate: "com.android.vndk.current.on_vendor.certificate.override",
 }
 
 android_app_certificate {
@@ -267,3 +379,4 @@ android_app_certificate {
     name: "com.qorvo.uwb.certificate.override",
     certificate: "com.qorvo.uwb.certificate.override",
 }
+
